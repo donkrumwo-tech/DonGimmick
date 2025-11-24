@@ -1,0 +1,27 @@
+{
+	"nodes":[
+		{"id":"d191b9ea06c46646","type":"group","x":720,"y":-140,"width":628,"height":581,"label":"图片生成&处理"},
+		{"id":"c7e9380df063b03e","type":"group","x":1420,"y":-140,"width":441,"height":581,"color":"1","label":"视频提示词"},
+		{"id":"7d3da749890e5ec1","type":"group","x":240,"y":-140,"width":441,"height":581,"label":"提示词反推"},
+		{"id":"d16c665987c8bb24","type":"group","x":1940,"y":-140,"width":300,"height":581,"label":"视频生成"},
+		{"id":"c5a512f8c1a8706a","type":"group","x":-100,"y":-140,"width":280,"height":581,"label":"参考图"},
+		{"id":"8771c26c0eac3fa6","type":"text","text":"Gemini（Nano Banana 2）","x":740,"y":-120,"width":268,"height":60},
+		{"id":"2b19c04c4ae98c2e","type":"file","file":"mind/assets/Pasted image 20251124111540.png","x":740,"y":-19,"width":268,"height":399},
+		{"id":"1e706c17490d1043","type":"file","file":"mind/assets/Pasted image 20251124111919.png","x":1060,"y":-20,"width":268,"height":400},
+		{"id":"dba4eb1d04588be7","type":"text","text":"去除所有文字","x":1060,"y":-120,"width":268,"height":60},
+		{"id":"7c4ed93d17c130c0","type":"text","text":"A minimalist vector illustration poster of traditional red Chinese lanterns floating against a warm beige background. The lanterns are spherical with vertical ribbed textures and hanging tassels. The design features a flat style with heavy noise grain texture and stipple shading to give it a retro, paper-like feel. The composition is clean and festive, celebrating the New Year. Soft lighting, warm color palette featuring coral red and cream.","x":260,"y":-20,"width":401,"height":400},
+		{"id":"4a0cd4ca6cad6cdc","type":"text","text":"Gemini / ChatGPT / 豆包","x":260,"y":-120,"width":401,"height":60},
+		{"id":"8a22fb878ea84b5a","type":"text","text":"multiple red Chinese lanterns hanging on thin strings, soft vintage illustration style, delicate textured shading, warm golden background, smooth gradient lighting, elegant red tassels, traditional festive atmosphere. looping animation: the lanterns gently sway left and right with small amplitude, soft pendulum motion, perfectly seamless loop, no sudden changes, consistent size and position, subtle bounce. add refined light sweep effect: a soft horizontal highlight gliding across the lantern surfaces, smooth glossy sheen, slow shimmering reflection, gentle glow passing from left to right. The sweep is subtle and continuous, stylized cinematic lighting. smooth motion, no distortion, no flicker, stable shapes, stable textures.","x":1440,"y":-19,"width":401,"height":440},
+		{"id":"89ed6c7d80da003b","type":"text","text":"Gemini / ChatGPT / 豆包\n根据生成结果优化迭代","x":1440,"y":-120,"width":401,"height":80},
+		{"id":"5baa8f71b97f3cd3","type":"file","file":"mind/assets/Multiple_red_chinese_202511241154_dih8d.mp4","x":1960,"y":-20,"width":248,"height":441},
+		{"id":"5effac17798aad06","type":"text","text":"VEO3.1 （第5次）","x":1960,"y":-120,"width":248,"height":60},
+		{"id":"64d56435413d716c","type":"text","text":"Pinterest / 小红书","x":-80,"y":-120,"width":225,"height":60},
+		{"id":"4054c12dc659367e","type":"file","file":"mind/assets/Pasted image 20251124110629.png","x":-80,"y":-20,"width":225,"height":400}
+	],
+	"edges":[
+		{"id":"fae5cbc9de627524","fromNode":"d191b9ea06c46646","fromSide":"right","toNode":"c7e9380df063b03e","toSide":"left"},
+		{"id":"85a293830747044d","fromNode":"c5a512f8c1a8706a","fromSide":"right","toNode":"7d3da749890e5ec1","toSide":"left"},
+		{"id":"031152f5b543dc1e","fromNode":"7d3da749890e5ec1","fromSide":"right","toNode":"d191b9ea06c46646","toSide":"left"},
+		{"id":"51894426343b6259","fromNode":"c7e9380df063b03e","fromSide":"right","toNode":"d16c665987c8bb24","toSide":"left"}
+	]
+}
